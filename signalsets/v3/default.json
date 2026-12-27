@@ -177,7 +177,7 @@
   "signals": [
     {"id": "TERRITORY_EOT_7DF_7DF", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7DF", "rax": "7E9", "cmd": {"22": "1E1C"}, "freq": 1, "filter": { "to": 2024 }, "dbgfilter": { "to": 2011, "years": [2013, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023] },
+{ "hdr": "7DF", "rax": "7E9", "cmd": {"22": "1E1C"}, "freq": 1, "filter": { "to": 2024 }, "dbgfilter": { "to": 2011, "years": [2013], "from": 2015 },
   "signals": [
     {"id": "TERRITORY_TOT_7DF", "path": "Transmission", "fmt": { "len": 16, "max": 500, "min": -500, "div": 16, "sign": true, "unit": "celsius" }, "name": "Transmission oil temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
